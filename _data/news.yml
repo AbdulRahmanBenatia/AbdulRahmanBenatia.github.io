@@ -1,0 +1,15 @@
+# Recent highlights shown on the home page (newest first).
+# `text` supports basic inline HTML (<em>, <strong>, <a>).
+
+items:
+  - date: "Nov 2026"
+    text: '<em>CARMA: Large-Scale Arabic Reddit Corpus for Mental Health Analysis</em> accepted to <strong>Findings of EACL 2027</strong>.'
+
+  - date: "Sep 2026"
+    text: 'Preprint on arXiv: <a href="https://arxiv.org/abs/2609.28245"><em>Beyond Poetry: Can Large Language Models Generate Classical Arabic Maqamat?</em></a>'
+
+  - date: "Sep 2026"
+    text: 'First-author paper on temporal patient-centered clinical sentiment published in <a href="https://www.jmir.org/2026/1/e96771/"><strong>JMIR</strong></a> (Vol. 28).'
+
+  - date: "May 2026"
+    text: 'Joined <strong>Thomson Reuters Labs</strong> as an Applied Scientist Intern working on dense retrieval and synthetic data.'

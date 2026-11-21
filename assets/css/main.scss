@@ -722,6 +722,73 @@ html[data-theme="dark"] .plate img {
   filter: sepia(0.25) brightness(0.9);
 }
 
+.news {
+  padding: clamp(2rem, 4.5vw, 3.4rem) 0;
+  border-bottom: 1px solid var(--ink);
+  animation: fade-up 1s 0.65s both;
+
+  &__head {
+    margin: 0 0 1.2rem !important;
+    font-family: $display;
+    font-size: clamp(1.75rem, 2.8vw, 2.25rem) !important;
+    line-height: 1.05;
+    color: var(--rubric);
+
+    &::before {
+      content: "§";
+      font-style: italic;
+      margin-right: 0.35em;
+      opacity: 0.6;
+    }
+  }
+
+  &__list {
+    list-style: none;
+    max-width: none !important;
+    margin: 0;
+    padding: 0 !important;
+    border-top: 1px solid var(--rule);
+  }
+
+  &__item {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    gap: 0.3rem 1.6rem;
+    align-items: baseline;
+    margin: 0 !important;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule);
+
+    &::marker { content: none !important; }
+    &:last-child { border-bottom: 0; padding-bottom: 0; }
+  }
+
+  &__date {
+    font-family: $mono;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--rubric);
+    white-space: nowrap;
+  }
+
+  &__text {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--ink);
+
+    strong { color: var(--ink); font-weight: 600; }
+  }
+}
+
+@media (max-width: $bp-sm) {
+  .news__item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.2rem;
+  }
+}
+
 .index {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

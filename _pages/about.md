@@ -61,6 +61,20 @@ Beyond academia, my interests span diverse domains, including literature and poe
   </figure>
 </div>
 
+{% if site.data.news.items %}
+<section class="news" aria-label="News">
+  <h2 class="news__head">News</h2>
+  <ol class="news__list">
+  {% for item in site.data.news.items %}
+    <li class="news__item">
+      <span class="news__date">{{ item.date }}</span>
+      <span class="news__text">{{ item.text }}</span>
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+{% endif %}
+
 <nav class="index" aria-label="Sections">
   <a href="/publications/"><span>01</span><strong>Publications</strong><em>papers &amp; preprints</em></a>
   <a href="/year-archive/"><span>02</span><strong>Blog</strong><em>essays &amp; reflections</em></a>

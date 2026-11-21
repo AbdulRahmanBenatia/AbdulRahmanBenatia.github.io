@@ -5,6 +5,13 @@
 self: "Morsy, A."
 
 items:
+  - year: 2027
+    kind: "Conference"
+    status: "Accepted"
+    title: "CARMA: Large-Scale Arabic Reddit Corpus for Mental Health Analysis"
+    authors: "Mankarious, S., Alqahtani, A. A., Morsy, A., Diab, M. T., & Zirikly, A."
+    venue: "Findings of the Association for Computational Linguistics: EACL 2027"
+
   - year: 2026
     kind: "Journal"
     title: "Temporal Analysis of Patient-Centered Sentiment in Clinical Notes for Patients With Mental Health Conditions: Retrospective Cohort Study"
