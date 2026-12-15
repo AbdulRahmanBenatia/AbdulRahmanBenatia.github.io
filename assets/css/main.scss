@@ -2040,3 +2040,14 @@ html[data-theme="dark"] .plate img {
   .gate, .gate__fill, .gate__icon { transition: none; }
   .gate:hover, .gate:focus-visible { transform: none; }
 }
+
+/* quiet links to the art accounts, at the end of the Art page */
+.elsewhere {
+  margin: 3.5rem 0 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+  span { font-style: italic; margin-right: 0.25em; }
+  a { color: var(--muted); text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover { color: var(--rubric); border-bottom-color: currentColor; }
+}
